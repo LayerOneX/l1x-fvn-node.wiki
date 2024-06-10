@@ -109,8 +109,8 @@ root@ubuntu-s-4vcpu-8gb-sgp1-01:~#
 ## Step 4: Clone the Repository
 
 ```bash
-git clone git@github.com:L1X-Foundation/l1x-fvn-node.git
-cd l1x-fvn-node
+git clone git@github.com:L1X-Foundation-Public/l1x-fvn-node-public.git
+cd l1x-fvn-node-public
 ```
 
 - Verify the files:
