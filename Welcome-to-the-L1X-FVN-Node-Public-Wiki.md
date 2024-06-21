@@ -1,5 +1,3 @@
-# Welcome to the L1X FVN Node Public Wiki
-
 This wiki provides comprehensive guides and documentation to help you manage and update your L1X FVN Node effectively.
 
 ## Contents
