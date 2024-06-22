@@ -10,7 +10,7 @@ This guide will walk you through the process of updating the `boot_nodes` in bot
 
 Here are the default and new bootnode addresses to be included:
 
-```toml
+```
 [
     "/ip4/13.233.82.200/tcp/5010/p2p/FVN_BOOTNODE-1",
     "/ip4/13.232.194.242/tcp/5010/p2p/FVN_BOOTNODE-2",
@@ -59,7 +59,7 @@ disable_snapshot = false
 
 Replace the existing `boot_nodes` addresses with your new values. Make sure to maintain the correct format. For example:
 
-```toml
+```
 boot_nodes = [
     "/ip4/13.233.82.200/tcp/5010/p2p/FVN_BOOTNODE-1",
     "/ip4/13.232.194.242/tcp/5010/p2p/FVN_BOOTNODE-2",
