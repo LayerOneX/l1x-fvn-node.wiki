@@ -126,7 +126,7 @@ sudo chmod +x tearDownL1X.sh
 sudo ./tearDownL1X.sh
 ```
 
-### 11. Restart the L1X Node
+### 12. Restart the L1X Node
 
 To apply the changes, restart your L1X node. Navigate to the root of your node directory and run the restart script:
 
