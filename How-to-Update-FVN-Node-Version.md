@@ -28,11 +28,19 @@ Pull the latest changes from the remote repository:
 git pull origin master
 ```
 
-## Step 4: Restart the L1X-Core Container
-Restart the L1X-Core container to apply the updates:
+## Step 3. Teardown Local Data 
+
+Perform Teardown which basically removes local chain data and syncs the latest one
 
 ```bash
-docker restart v2_core_server
+sudo chmod +x tearDownL1X.sh
+sudo ./tearDownL1X.sh
+```
+
+## Step 4: Start L1X Core :
+
+```bash
+./startL1X.sh
 ```
 
 ## Step 5: View Logs
