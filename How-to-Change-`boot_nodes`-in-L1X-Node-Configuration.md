@@ -117,6 +117,15 @@ boot_nodes = [
 
 After making your changes, save the file and exit the editor.
 
+### 11. Teardown Local Data 
+
+Perform Teardown which basically removes local chain data and syncs the latest one
+
+```bash
+sudo chmod +x tearDownL1X.sh
+sudo ./tearDownL1X.sh
+```
+
 ### 11. Restart the L1X Node
 
 To apply the changes, restart your L1X node. Navigate to the root of your node directory and run the restart script:
