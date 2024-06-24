@@ -28,7 +28,7 @@ Pull the latest changes from the remote repository:
 git pull origin master
 ```
 
-## Step 4. Teardown Local Data 
+## Step 4: Teardown Local Data 
 
 Perform Teardown which basically removes local chain data and syncs the latest one
 
