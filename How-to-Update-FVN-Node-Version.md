@@ -28,7 +28,7 @@ Pull the latest changes from the remote repository:
 git pull origin master
 ```
 
-## Step 3. Teardown Local Data 
+## Step 4. Teardown Local Data 
 
 Perform Teardown which basically removes local chain data and syncs the latest one
 
@@ -37,13 +37,13 @@ sudo chmod +x tearDownL1X.sh
 sudo ./tearDownL1X.sh
 ```
 
-## Step 4: Start L1X Core :
+## Step 5: Start L1X Core :
 
 ```bash
 ./startL1X.sh
 ```
 
-## Step 5: View Logs
+## Step 6: View Logs
 To ensure that the node is running correctly and to monitor the logs, execute:
 
 ```bash
