@@ -11,16 +11,7 @@ This guide will walk you through the process of updating the `boot_nodes` in bot
 Here are the default and new bootnode addresses to be included:
 
 ```
-[
-    "/ip4/13.233.82.200/tcp/5010/p2p/FVN_BOOTNODE-1",
-    "/ip4/13.232.194.242/tcp/5010/p2p/FVN_BOOTNODE-2",
-    "/ip4/3.110.183.243/tcp/5010/p2p/FVN_BOOTNODE-3",
-    "/ip4/3.108.252.128/tcp/5010/p2p/FVN_BOOTNODE-4",
-    "/ip4/65.2.29.20/tcp/5010/p2p/FVN_BOOTNODE-5",
-    "/ip4/13.233.148.1/tcp/5010/p2p/FVN_BOOTNODE-6",
-    "/ip4/65.0.17.246/tcp/5010/p2p/FVN_BOOTNODE-7",
-    "/ip4/13.233.198.52/tcp/5010/p2p/FVN_BOOTNODE-8"
-]
+["/ip4/15.207.185.144/tcp/5010/p2p/FVN_BOOTNODE-MASTER"]  
 ```
 
 ## Steps to Update `boot_nodes`
@@ -60,16 +51,7 @@ disable_snapshot = false
 Replace the existing `boot_nodes` addresses with your new values. Make sure to maintain the correct format. For example:
 
 ```
-boot_nodes = [
-    "/ip4/13.233.82.200/tcp/5010/p2p/FVN_BOOTNODE-1",
-    "/ip4/13.232.194.242/tcp/5010/p2p/FVN_BOOTNODE-2",
-    "/ip4/3.110.183.243/tcp/5010/p2p/FVN_BOOTNODE-3",
-    "/ip4/3.108.252.128/tcp/5010/p2p/FVN_BOOTNODE-4",
-    "/ip4/65.2.29.20/tcp/5010/p2p/FVN_BOOTNODE-5",
-    "/ip4/13.233.148.1/tcp/5010/p2p/FVN_BOOTNODE-6",
-    "/ip4/65.0.17.246/tcp/5010/p2p/FVN_BOOTNODE-7",
-    "/ip4/13.233.198.52/tcp/5010/p2p/FVN_BOOTNODE-8"
-]
+boot_nodes = ["/ip4/15.207.185.144/tcp/5010/p2p/FVN_BOOTNODE-MASTER"]  
 ```
 
 ### 5. Save and Close the Main Config File
@@ -101,16 +83,7 @@ Scroll through the file until you find the `boot_nodes` setting, similar to the 
 Replace the existing `boot_nodes` addresses with your new values:
 
 ```toml
-boot_nodes = [
-    "/ip4/13.233.82.200/tcp/5010/p2p/FVN_BOOTNODE-1",
-    "/ip4/13.232.194.242/tcp/5010/p2p/FVN_BOOTNODE-2",
-    "/ip4/3.110.183.243/tcp/5010/p2p/FVN_BOOTNODE-3",
-    "/ip4/3.108.252.128/tcp/5010/p2p/FVN_BOOTNODE-4",
-    "/ip4/65.2.29.20/tcp/5010/p2p/FVN_BOOTNODE-5",
-    "/ip4/13.233.148.1/tcp/5010/p2p/FVN_BOOTNODE-6",
-    "/ip4/65.0.17.246/tcp/5010/p2p/FVN_BOOTNODE-7",
-    "/ip4/13.233.198.52/tcp/5010/p2p/FVN_BOOTNODE-8"
-]
+boot_nodes = ["/ip4/15.207.185.144/tcp/5010/p2p/FVN_BOOTNODE-MASTER"]  
 ```
 
 ### 10. Save and Close the Runtime Config File
