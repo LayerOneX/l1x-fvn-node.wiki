@@ -29,7 +29,6 @@ git pull origin master
 ```
 
 ## Step 4: If version = 2.3.0 (Optional)
-Make changes to the config.toml file:
 ```bash
 echo -e '\nrpc_disable_estimate_fee = false' >> config.toml
 ```
