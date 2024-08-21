@@ -32,7 +32,6 @@ git pull origin master
 Make changes to the config.toml file:
 ```bash
 echo -e '\nrpc_disable_estimate_fee = false' >> config.toml
-echo -e '\nrpc_disable_estimate_fee = false' >> l1x_data/l1x/config.toml
 ```
 
 ## Step 5: Teardown Local Data 
