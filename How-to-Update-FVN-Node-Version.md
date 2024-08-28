@@ -28,7 +28,7 @@ Pull the latest changes from the remote repository:
 git pull origin master
 ```
 
-## Step 4: If version = 2.3.0 (Optional)
+## Step 4: If version = 2.3.0 (run only once during update)
 ```bash
 echo -e '\nrpc_disable_estimate_fee = false' >> config.toml
 ```
