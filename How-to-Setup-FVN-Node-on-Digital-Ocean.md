@@ -42,49 +42,9 @@
 ![Add Backup Plan](https://github.com/L1X-Foundation-Public/l1x-fvn-node-public/assets/129934673/95dddcec-ee5f-48c0-9898-fc0c206f6a61)
 
 
-7. **Add SSH Key**
+7. Select Password as your Authentication Method
+<img width="1245" alt="Screenshot 2024-09-03 at 6 48 15 PM" src="https://github.com/user-attachments/assets/3ed4f689-926c-4e73-9f4c-734690af71fe">
 
-    This step is performed on your local machine:
-
-    - **Create an SSH key pair:**
-
-    ```bash
-    ssh-keygen
-    ```
-
-    - Save the key pair into the `.ssh/` subdirectory in your home directory, or specify an alternate path.
-
-    ```bash
-    Generating public/private rsa key pair.
-    Enter file in which to save the key (/your_home/.ssh/id_rsa):
-    ```
-
-    - Press enter to save, or specify an alternate path.
-
-    ```bash
-    Enter passphrase (empty for no passphrase):
-    ```
-
-    - After successful key generation:
-
-    ```bash
-    Your identification has been saved in /your_home/.ssh/id_rsa
-    Your public key has been saved in /your_home/.ssh/id_rsa.pub
-    The key fingerprint is:
-    SHA256:/hk7MJ5n5aiqdfTVUZr+2Qt+qCiS7BIm5Iv0dxrc3ks user@host
-    ```
-
-    - **Access the public key:**
-
-    ```bash
-    cat ~/.ssh/id_rsa.pub
-    ```
-
-    ![Public Key Output](https://prod-files-secure.s3.us-west-2.amazonaws.com/1e8b5de1-8bec-4389-9e52-0b24de22d233/0ed8a252-0905-4464-bed9-eadc5483c34d/Screenshot_2024-06-07_at_5.50.44_pm.png)
-
-    - **Paste the public key on Digital Ocean:**
-
-    ![Paste Public Key](https://prod-files-secure.s3.us-west-2.amazonaws.com/1e8b5de1-8bec-4389-9e52-0b24de22d233/92fccd35-fee5-4631-a2f5-62c3d4c9d805/Screenshot_2024-06-07_at_5.51.17_pm.png)
 
 8. **Complete the Process by Clicking Create Droplet**
 
@@ -94,11 +54,11 @@
 
     ![Droplet Ready](https://prod-files-secure.s3.us-west-2.amazonaws.com/1e8b5de1-8bec-4389-9e52-0b24de22d233/58851131-448d-4c6d-8f34-71e98240f286/Untitled.png)
 
-## Step 3: Login/SSH into Your Host
+## Step 3: Login/SSH into Your Host: Access Droplet console
+<img width="1309" alt="Screenshot 2024-09-03 at 6 50 13 PM" src="https://github.com/user-attachments/assets/889a4e05-2c6b-4ad3-b120-cc98b1148674">
 
-```bash
-ssh root@<host_ip>
-```
+## Step 3.1: Launch Console console
+<img width="1372" alt="Screenshot 2024-09-03 at 6 51 09 PM" src="https://github.com/user-attachments/assets/2c32bd3a-2775-4ca6-86b0-a03b9524f00d">
 
 Output:
 
