@@ -30,7 +30,7 @@ git pull origin master
 
 ## Step 4: If version = 2.3.0 (run only once during update)
 
-**if "rpc_disable_estimate_fee" already exists in config.toml , skip this**
+**If "rpc_disable_estimate_fee" already exists in config.toml , skip this**
 
 ```bash
 echo -e '\nrpc_disable_estimate_fee = false' >> config.toml
