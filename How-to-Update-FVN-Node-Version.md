@@ -28,15 +28,7 @@ Pull the latest changes from the remote repository:
 git pull origin master
 ```
 
-## Step 4: If version = 2.3.0 (run only once during update)
-
-**If "rpc_disable_estimate_fee" already exists in config.toml , skip this**
-
-```bash
-echo -e '\nrpc_disable_estimate_fee = false' >> config.toml
-```
-
-## Step 5: Teardown Local Data 
+## Step 4: Teardown Local Data 
 
 Perform Teardown which basically removes local chain data and syncs the latest one
 
@@ -45,13 +37,13 @@ sudo chmod +x tearDownL1X.sh
 sudo ./tearDownL1X.sh
 ```
 
-## Step 6: Start L1X Core :
+## Step 5: Start L1X Core :
 
 ```bash
 ./startL1X.sh
 ```
 
-## Step 7: View Logs
+## Step 6: View Logs
 To ensure that the node is running correctly and to monitor the logs, execute:
 
 ```bash
