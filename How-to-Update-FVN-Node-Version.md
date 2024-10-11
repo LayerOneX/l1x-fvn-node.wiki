@@ -40,7 +40,7 @@ sudo ./tearDownL1X.sh
 ## Step 5: Start L1X Core :
 
 ```bash
-./startL1X.sh
+sudo ./startL1X.sh
 ```
 
 ## Step 6: View Logs
