@@ -38,7 +38,7 @@ sudo ./tearDownL1X.sh
 ```
 
 
-### Step 5: Configure L1X-Node Credentials  :
+## Step 5: Configure L1X-Node Credentials  :
 
 Assign Valid L1X Node Credentials **Private Key (without 0x Prefix), Address (without 0x Prefix) and FVN Identifier** without 0x Prefix in **config.toml** file
 
