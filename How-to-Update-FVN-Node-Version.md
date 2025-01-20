@@ -28,7 +28,7 @@ Pull the latest changes from the remote repository:
 git pull origin master
 ```
 
-## Step 4: Teardown Local Data (Optional - Use only when the node logs display errors)
+## Step 4: Teardown Local Data
 
 Perform Teardown to remove local chain data and syncs the latest one
 
@@ -37,13 +37,29 @@ sudo chmod +x tearDownL1X.sh
 sudo ./tearDownL1X.sh
 ```
 
-## Step 5: Start L1X Core :
+
+### Step 5: Configure L1X-Node Credentials  :
+
+Assign Valid L1X Node Credentials **Private Key (without 0x Prefix), Address (without 0x Prefix) and FVN Identifier** without 0x Prefix in **config.toml** file
+
+While replacing keep with double quotation
+
+```
+node_private_key = "<REPLACE_NODE_PRIVATE_KEY>"
+node_address = "<REPLACE_NODE_ADDRESS>"
+fvn_uuid = "<REPLACE_FVN_UUID>"
+
+```
+
+To find FVN Identifier from Link : https://l1xapp.com/node-operator/node-schedule
+
+## Step 6: Start L1X Core :
 
 ```bash
 sudo ./startL1X.sh
 ```
 
-## Step 6: View Logs
+## Step 7: View Logs
 To ensure that the node is running correctly and to monitor the logs, execute:
 
 ```bash
