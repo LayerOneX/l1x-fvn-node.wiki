@@ -37,8 +37,22 @@ sudo chmod +x tearDownL1X.sh
 sudo ./tearDownL1X.sh
 ```
 
+### Step 5: Generate L1X Artifact (Config and Docker Compose file) :
 
-## Step 5: Configure L1X-Node Credentials  :
+Give executable permission to 'generateArtifact.sh'
+
+```
+sudo chmod +x generateArtifact.sh
+./generateArtifact.sh
+```
+
+Run 'generateArtifact.sh' to Generate L1X Artifact such as config.toml and docker-compose.yml necessary to start the node
+
+
+- **Default L1X DB Port : 5432**
+
+
+## Step 6: Configure L1X-Node Credentials  :
 
 Assign Valid L1X Node Credentials **Private Key (without 0x Prefix), Address (without 0x Prefix) and FVN Identifier** without 0x Prefix in **config.toml** file
 
@@ -53,13 +67,13 @@ fvn_uuid = "<REPLACE_FVN_UUID>"
 
 To find FVN Identifier from Link : https://l1xapp.com/node-operator/node-schedule
 
-## Step 6: Start L1X Core :
+## Step 7: Start L1X Core :
 
 ```bash
 sudo ./startL1X.sh
 ```
 
-## Step 7: View Logs
+## Step 8: View Logs
 To ensure that the node is running correctly and to monitor the logs, execute:
 
 ```bash
