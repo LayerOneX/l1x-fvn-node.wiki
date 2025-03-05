@@ -60,9 +60,15 @@ root@ubuntu-s-4vcpu-8gb-sgp1-01:~#
  
 ```bash
 git clone https://github.com/LayerOneX/l1x-core.git
-git pull --all
-git checkout pre-release
+```
+```bash
 cd l1x-core
+```
+```bash
+git pull --all
+```
+```bash
+git checkout pre-release
 ```
 Verify the files:
 ```bash
@@ -70,18 +76,38 @@ ls
 ```
 <img width="452" alt="image" src="https://github.com/user-attachments/assets/800e9b98-3026-4dfe-bd0b-93d4aaae5413" />
 
+## Step 5 Install Docker
 
-## Step 5: Install Docker 
-- Reference: [Installing Docker](https://www.notion.so/Installing-Docker-a6dc27229e6444e985aee86ccb837b98?pvs=21)
- 
-## Step 6: Install Docker Compose 
-- Reference: [Installing Docker Compose](https://www.notion.so/Installing-Docker-Compose-91b3911dfa27494995f3651cb770ca01?pvs=21)
- 
-## Step 7: Check Docker Status 
 ```bash
-sudo systemctl status docker
+apt-get update
 ```
-
+```bash
+apt-get install -y docker.io
+```
+```bash
+service docker start
+```
+```bash
+systemctl enable docker
+```
+```bash
+systemctl start docker
+```
+## Step 6: Install Docker Compose
+```bash
+curl -L https://github.com/docker/compose/releases/latest/download/docker-compose-$(uname -s)-$(uname -m) -o /usr/local/bin/docker-compose
+```
+```bash
+chmod +x /usr/local/bin/docker-compose
+```
+## Step 7: Check Docker Status
+```bash
+docker -v
+```
+```bash
+docker-compose -v
+```
+ 
 ## Step 8: Set Database Credentials for docker-compose.yml
 ```bash
 nano docker-compose.yml
@@ -112,12 +138,18 @@ node_verifying_key = ""
 1.   Set executable permissions:
 ```bash
 chmod +x ./run_l1x_core_node.sh
+```
+```bash
 chmod +x ./docker-compose-entrypoint.sh
 ```
 2. Build the binary:
 ```bash
 rm -rf target/
+```
+```bash
 docker build -f Dockerfile-build -t l1x-v2-compiler .
+```
+```bash
 docker run --rm -v .:/build l1x-v2-compiler
 ```
 
