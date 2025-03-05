@@ -60,10 +60,11 @@ root@ubuntu-s-4vcpu-8gb-sgp1-01:~#
  
 ```bash
 git clone https://github.com/LayerOneX/l1x-core.git
+git pull --all
+git checkout pre-release
 cd l1x-core
 ```
- Verify the files:
- 
+Verify the files:
 ```bash
 ls
 ```
