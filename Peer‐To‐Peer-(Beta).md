@@ -89,7 +89,7 @@ nano docker-compose.yml
 
 ## Step 9:  Copy config.toml.example to edit
 ```bash
-cp config.toml.example config.toml./generateArtifact.sh
+cp config.toml.example config.toml
 ```
  
  
