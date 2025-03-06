@@ -64,12 +64,7 @@ git clone https://github.com/LayerOneX/l1x-core.git
 ```bash
 cd l1x-core
 ```
-```bash
-git pull --all
-```
-```bash
-git checkout pre-release
-```
+
 Verify the files:
 ```bash
 ls
