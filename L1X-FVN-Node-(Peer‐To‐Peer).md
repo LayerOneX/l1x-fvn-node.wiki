@@ -124,12 +124,12 @@ nano config.toml
 - Replace the placeholders with your credentials:
  
 ```bash
-node_private_key = "<YOUR PRIVATE KEY GOES HERE>"
+node_private_key = "<YOUR PRIVATE KEY GOES HERE>" Note: node_private_key will be without 0x prefix
 node_address = "<YOUR PUBLIC KEY GOES HERE>"  Note: node_address will be without 0x prefix
-node_verifying_key = ""
+node_verifying_key = "" Note: node_verifying_key will be blank with quotes as in the file.
 ```
 
-## Step 10: Building from Source using and and docker compose
+## Step 10: Building from Source using and and docker-compose
 1.   Set executable permissions:
 ```bash
 chmod +x ./run_l1x_core_node.sh
