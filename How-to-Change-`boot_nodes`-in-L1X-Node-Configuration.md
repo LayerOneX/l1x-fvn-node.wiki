@@ -11,7 +11,7 @@ This guide will walk you through the process of updating the `boot_nodes` in bot
 Here are the default and new bootnode addresses to be included:
 
 ```
-["/ip4/15.207.185.144/tcp/5010/p2p/FVN_BOOTNODE-MASTER"]  
+["/ip4/15.207.7.134/tcp/5010/p2p/FVN_BOOTNODE-MASTER"]  
 ```
 
 ## Steps to Update `boot_nodes`
