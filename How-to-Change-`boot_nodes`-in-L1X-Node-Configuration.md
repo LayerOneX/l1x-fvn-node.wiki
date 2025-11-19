@@ -11,7 +11,7 @@ This guide will walk you through the process of updating the `boot_nodes` in bot
 Here are the default and new bootnode addresses to be included:
 
 ```
-["/ip4/15.207.7.134/tcp/5010/p2p/FVN_BOOTNODE-MASTER"]  
+["/ip4/3.111.106.79/tcp/5010/p2p/FVN_BOOTNODE-MASTER"]  
 ```
 
 ## Steps to Update `boot_nodes`
@@ -51,7 +51,7 @@ disable_snapshot = false
 Replace the existing `boot_nodes` addresses with your new values. Make sure to maintain the correct format. For example:
 
 ```
-boot_nodes = ["/ip4/15.207.7.134/tcp/5010/p2p/FVN_BOOTNODE-MASTER"]  
+boot_nodes = ["/ip4/3.111.106.79/tcp/5010/p2p/FVN_BOOTNODE-MASTER"]  
 ```
 
 ### 5. Save and Close the Main Config File
@@ -83,7 +83,7 @@ Scroll through the file until you find the `boot_nodes` setting, similar to the 
 Replace the existing `boot_nodes` addresses with your new values:
 
 ```toml
-boot_nodes = ["/ip4/15.207.7.134/tcp/5010/p2p/FVN_BOOTNODE-MASTER"]  
+boot_nodes = ["/ip4/3.111.106.79/tcp/5010/p2p/FVN_BOOTNODE-MASTER"]  
 ```
 
 ### 10. Save and Close the Runtime Config File
