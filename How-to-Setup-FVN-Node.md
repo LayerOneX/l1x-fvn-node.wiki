@@ -1,9 +1,5 @@
 # L1X FVN Node Setup Guide
 
-## Useful Links:
-- YouTube Tutorial: [Watch the Setup Guide on YouTube](https://www.youtube.com/watch?v=rVmyP-yaMTA)
-- GitHub Wiki: [Visit the GitHub Wiki for Detailed Documentation](https://github.com/L1X-Foundation-Public/l1x-fvn-node-public/wiki)
-
 ## System Requirements:
 - Operating System: Linux (recommended), MacOS
 - RAM: 4 GB Minimum
@@ -75,6 +71,10 @@ Replace `Folder_name` with any name you like.
 #### Next: Continue with the setup
 
 From inside the new folder, continue with **Step 0: Git Clone the repository** below and follow every step. In **Step 3: Configure L1X-Node Credentials**, enter the Node Address, Node UUID and Private Key you saved above.
+
+## Useful Links:
+- YouTube Tutorial: [Watch the Setup Guide on YouTube](https://www.youtube.com/watch?v=rVmyP-yaMTA)
+- GitHub Wiki: [Visit the GitHub Wiki for Detailed Documentation](https://github.com/L1X-Foundation-Public/l1x-fvn-node-public/wiki)
 
 ## Prerequisites:
 Ensure that you have Git, Docker and Docker Compose installed on your system:
