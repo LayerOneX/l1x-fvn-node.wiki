@@ -74,7 +74,7 @@ From inside the new folder, continue with **Step 0: Git Clone the repository** b
 
 ## Useful Links:
 - YouTube Tutorial: [Watch the Setup Guide on YouTube](https://www.youtube.com/watch?v=rVmyP-yaMTA)
-- GitHub Wiki: [Visit the GitHub Wiki for Detailed Documentation](https://github.com/L1X-Foundation-Public/l1x-fvn-node-public/wiki)
+- GitHub Wiki: [Visit the GitHub Wiki for Detailed Documentation](https://github.com/LayerOneX/l1x-fvn-node/wiki)
 
 ## Prerequisites:
 Ensure that you have Git, Docker and Docker Compose installed on your system:
